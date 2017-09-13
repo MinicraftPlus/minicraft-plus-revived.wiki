@@ -9,9 +9,9 @@ Features:
 
 -Change game mode with shift-c for creative, shift-s for survival, and shift-t for score mode.
 
--change game speed with shift-plus(equals key) and shift-minus. Shift-0 to reset to default.
+-change game tick speed with shift-plus(equals key) and shift-minus. Shift-0 to reset to default.
 
--pressing the above keys without shift will have the same 3 effects, but on the player walk speed rather than the game speed.
+-pressing the above keys without shift will have the same 3 effects, but on the player walk speed rather than the game tick speed.
 
 -change time of day with 1-4. Daylight works in four sections, and each key sets the time, and therefore lighting, to the beginning of the corresponding section:
 1=darkness to light (midnight to morning)
