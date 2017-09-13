@@ -26,8 +26,8 @@ Note that for the first day of the game, before you pass midnight once, it is br
 
 -shift-h makes the player lose one heart of health.
 
--shift-g adds all the items you would get in a creative inventory to the player's inventory.
-
 -shift-u, and shift-d, place a stairs up, and a stairs down respectively, at the player's current position. Note: I think, out of all the other debug features, this is most likely to cause problems with the game.
 
--i think it's ctrl-t that reduces the time in score mode to 5 seconds. But it may be something else.
+-ctrl-t reduces the time in score mode to 5 seconds.
+
+-alt-t reloads the 9 tiles around you, which doesn't mean much in single player mode, but can reveal glitches in told loading if connected a server.
