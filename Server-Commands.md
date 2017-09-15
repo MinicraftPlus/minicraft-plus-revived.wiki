@@ -1,8 +1,8 @@
 Here is a list of the server commands. The list, and in-game help page/text, is defined in [minicraft/ConsoleReader.java](https://github.com/chrisj42/minicraft-plus-revived/blob/master/src/minicraft/ConsoleReader.java), but I'll sort of duplicate it here.
 
-### HELP - describes the function of each command. Specify a command name to read more about how to use it.
+#### HELP - describes the function of each command. Specify a command name to read more about how to use it.
 
-####Arguments: `--all | [cmd]`
+##### Arguments: `--all | [cmd]`
 
   no arguments: prints a list of all available commands, with a short description of each.
   cmd: a command name. will print the short description of that command, along with usage details such as what parameters/arguments it uses, and what function each argument has, and what the defualt behavior is if a given argument is ommitted.
