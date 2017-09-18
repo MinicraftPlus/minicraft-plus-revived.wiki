@@ -19,13 +19,13 @@ Here is a list of the server commands. The list, and in-game help page/text, is 
 
   Note that the usage symbols may be nested, so a <> inside a [] is only required if you do whatever else is inside the [].
 
-
+---
 ### STATUS - display some server stats.
 #### Arguments: none.
 
   displays server fps, and number of players connected.
 
-
+---
 ### CONFIG - change various server settings.
 #### Arguments: `[option_name [value]]`
 
@@ -35,11 +35,11 @@ Here is a list of the server commands. The list, and in-game help page/text, is 
 
   option_name value:, will set the option to the specified value, provided it is a valid value for that option.
 
-
+---
 ### STOP - close the server.
 #### Arguments: none.
 
-
+---
 ### RESTART - restart the server.
 #### Arguments: none.
 
