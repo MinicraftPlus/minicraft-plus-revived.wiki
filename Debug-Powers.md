@@ -5,29 +5,29 @@ Be aware that these features are not guaranteed​ to be stable, and so it is po
 
 Features:
 
--press F3 to show a display not unlike Minecraft's own F3 menu. This works outside of debug mode as well.
+- press F3 to show a display not unlike Minecraft's own F3 menu. This works outside of debug mode as well.
 
--Change game mode with shift-c for creative, shift-s for survival, and shift-t for score mode.
+- Change game mode with shift-c for creative, shift-s for survival, and shift-t for score mode.
 
--change game tick speed with shift-plus(equals key) and shift-minus. Shift-0 to reset to default.
+- change game tick speed with shift-plus(equals key) and shift-minus. Shift-0 to reset to default.
 
--pressing the above keys without shift will have the same 3 effects, but on the player walk speed rather than the game tick speed.
+- pressing the above keys without shift will have the same 3 effects, but on the player walk speed rather than the game tick speed.
 
--change time of day with 1-4. Daylight works in four sections, and each key sets the time, and therefore lighting, to the beginning of the corresponding section:
+- change time of day with 1-4. Daylight works in four sections, and each key sets the time, and therefore lighting, to the beginning of the corresponding section:
 1=darkness to light (midnight to morning)
 2=light ( morning to afternoon)
 3=light to dark (afternoon to night)
 4=dark (night to midnight)
 Note that for the first day of the game, before you pass midnight once, it is bright as day in the morning.
 
--shift-R will reload the game, and has a different behavior depending on whether you loaded a save file, or created a new world. If you loaded a file last, then the file will be reloaded (though if you saved it will load the saved file). But if it's a newly generated world, then an entirely new world will be generated.
+- shift-R will reload the game, and has a different behavior depending on whether you loaded a save file, or created a new world. If you loaded a file last, then the file will be reloaded (though if you saved it will load the saved file). But if it's a newly generated world, then an entirely new world will be generated.
 
--shift-p quickly clears all the player's current potion effects.
+- shift-p quickly clears all the player's current potion effects.
 
--shift-h makes the player lose one heart of health.
+- shift-h makes the player lose one heart of health.
 
--shift-u, and shift-d, place a stairs up, and a stairs down respectively, at the player's current position. Note: I think, out of all the other debug features, this is most likely to cause problems with the game.
+- shift-u, and shift-d, place a stairs up, and a stairs down respectively, at the player's current position. Note: I think, out of all the other debug features, this is most likely to cause problems with the game.
 
--ctrl-t reduces the time in score mode to 5 seconds.
+- ctrl-t reduces the time in score mode to 5 seconds.
 
--alt-t reloads the 9 tiles around you, which doesn't mean much in single player mode, but can reveal glitches in told loading if connected a server.
+- alt-t reloads the 9 tiles around you, which doesn't mean much in single player mode, but can reveal glitches in told loading if connected a server.
