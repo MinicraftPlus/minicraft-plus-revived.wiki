@@ -15,3 +15,6 @@ Light potioms temporarily increase the light radius of youself, as well as torch
 ---
 
 The green armor is snake armor, and you can get the material for it after beating the airwizard, on the 4 underground level.
+
+---
+
