@@ -1,3 +1,3 @@
 Welcome to the minicraft-plus-revived wiki!
 
-...currently, it's a little lonely here... but that's okay. :)
+I've added a couple fairly substantial pages, finally! Page listing is to the right.
