@@ -1,7 +1,5 @@
 This page is dedicated to describing items whose purpose, or even identity, is unclear. So, without further ado, let's begin!
 
----
-
 I suppose a good place to start is the crafting UI. I'll just explain the non-intuitive part: the requirements panel, lower right, for some reason display total REQ / total STOCK, req being how many of that item you need, and stock being how many you have. I think it makes more sense the other way, but I haven't bothered changing it.
 
 ---
