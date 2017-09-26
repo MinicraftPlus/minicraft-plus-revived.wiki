@@ -16,3 +16,9 @@ Also, if you're lucky, there will be a chest inside the stone area, with a rando
 ---
 
 You may end up with a number of copies of "Antidious". Read and enjoy.
+
+---
+
+To build a house, there's a couple things you need to do. You have floors, walls, and doors are your disposal, in the wooden and stone varieties. :P there is also an assortment of colored wool you can get you fancy colorful floors. Just make a loom, and then checks the requirements. Wool is from sheep, obviously.
+
+To place down your wood, wool, or stone floors, you first have to dig out any grass, sand, and/or dirt, until you have a hole tile. You do this with a shovel. Once you have your hole, you can place your chosen flooring into it. To put walls and doors, you first have to have a floor of the same material of the wall/door you want to place; then just set it on top of the flooring. To remove wooden stuff, you should just use an axe, but use a pickaxe for stone, and wood of an axe doesn't work.
