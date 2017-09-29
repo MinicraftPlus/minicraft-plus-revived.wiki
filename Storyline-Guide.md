@@ -18,6 +18,6 @@ Now, as for the additional storyline: you will find grayed-out chests scattered 
 
 The significance of these chests to the storyline, is that you must find and unlock all of them. How may there are depends on map size and random chance; if you press F3, while on the dungeon level, it will display how many locked chests remain.  
 Upon unlocking the final chest, you will receive 5 golden apples (because why not), and you will "hear" a noise from the surface (a notification will display that says so). Should you then return to the surface, you'll run into a second airwizard boss. However, this one is much different. Besides the fact that you're on the surface, rather than the sky, and it is colored differently, the airwizard is much faster in many ways. It is not stopped by any tiles (NEED FACT CHECK), and it has much more health. It also does more damage.  
-Should you defeat this monster airwizard, you get a cool reward. Besides a rediculous number of points (not significant outside of score mode), you see the message "a constume lies on the ground...". If you open the options menu, you'll see a new entry: "wear skin". Put it on, and you look like an airwizard! :D Also, if you go into the sky, you'll be able to walk on air tiles.
+Should you defeat this monster airwizard, you get a cool reward.
 
 And that's the end of the official storyline.
