@@ -4,7 +4,7 @@ Here's a quick little guide on how to start a server in minicraft plus:
 
 Then to start a server, you need to choose or make a world, then you can either start the game from a command prompt with
 
-      java jar (minicraft plus filename).jar --server (name of world)
+      java -jar (minicraft plus filename).jar --server (name of world)
 
 Be sure to put the filename and/or the world name in quotes if they have spaces.
 
