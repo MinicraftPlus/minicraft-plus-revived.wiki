@@ -4,7 +4,7 @@ I suppose a good place to start is the crafting UI. I'll just explain the non-in
 
 ---
 
-Antidious" is a book. Read it by pressing the attack key while holding it in hand.
+"Antidious" is a book. Read it by pressing the attack key while holding it in hand.
 
 ---
 
