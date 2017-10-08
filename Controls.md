@@ -33,6 +33,6 @@ Here's all of them:
 
 Controls that exist, but aren't editable:
 
- - FPSDISP (Default key: "F3") - toggle fps display
+ - "F3" - toggle fps display
 
- - SAVE (Default key: "R") - shortcut key to save the world
+ - "R" - shortcut key to save the world (can also be done from pause menu)
