@@ -5,7 +5,25 @@ In score mode, you can choose the duration of the game, but there are only a cou
 
 ---
 
-In the sky, you'll find what looks like white ore, but when you try to mine it, it turns out to be invincible. This "cloud ore" serves no useful purpose, other than to provide a sense of unfulfillment in the player. :P
+To build a house, there's a couple things you need to do. You have floors, walls, and doors are your disposal, in the wooden and stone varieties. :P there is also an assortment of colored wool you can get you fancy colorful floors. Just make a loom, and then checks the requirements. Wool is from sheep, obviously.
+
+To place down your wood, wool, or stone floors, you first have to dig out any grass, sand, and/or dirt, until you have a hole tile. You do this with a shovel.
+Once you have your hole, you can place your chosen flooring into it.
+To put walls and doors, you first have to have a floor of the same material of the wall/door you want to place; then just set it on top of the flooring.
+
+To remove wooden stuff, you should just use an axe, but use a pickaxe for stone, and wood of an axe doesn't work.
+
+---
+
+Farming is a thing, although it isn't too complicated.
+Just use a hoe on dirt to make tilled dirt, which you can then place seeds into, which will grow into wheat.
+Use a hoe on grass to get seeds.
+Also, if you put water next to the tilled dirt, as in, one tile away, then it will accelerate the growth of the wheat.
+
+However, be careful not to walk on the tilled dirt too much, because if you do, it may turn back into regular dirt.
+This happens after a pretty random number of steps, so you could walk over one once and have it turn back, while another takes 4 "walk-overs" before it reverts back.
+This will happen even after you've planted wheat, so watch your step!
+It's about the number of steps, not the duration, so standing still on it will not make it turn into dirt.
 
 ---
 
@@ -15,10 +33,10 @@ Also, if you're lucky, there will be a chest inside the stone area, with a rando
 
 ---
 
-You may end up with a number of copies of "Antidious". Read and enjoy.
+You may end up with a number of copies of "Antidious". This is actually a book, which you can read with the ATTACK control (not the most aptly named; sorry). Read and enjoy.
 
 ---
 
-To build a house, there's a couple things you need to do. You have floors, walls, and doors are your disposal, in the wooden and stone varieties. :P there is also an assortment of colored wool you can get you fancy colorful floors. Just make a loom, and then checks the requirements. Wool is from sheep, obviously.
+In the sky, you'll find what looks like white ore, but when you try to mine it, it turns out to be invincible. This "cloud ore" serves no useful purpose, other than to provide a sense of unfulfillment in the player. :P
 
-To place down your wood, wool, or stone floors, you first have to dig out any grass, sand, and/or dirt, until you have a hole tile. You do this with a shovel. Once you have your hole, you can place your chosen flooring into it. To put walls and doors, you first have to have a floor of the same material of the wall/door you want to place; then just set it on top of the flooring. To remove wooden stuff, you should just use an axe, but use a pickaxe for stone, and wood of an axe doesn't work.
+---
