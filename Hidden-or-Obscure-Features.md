@@ -33,7 +33,7 @@ Also, if you're lucky, there will be a chest inside the stone area, with a rando
 
 ---
 
-You may end up with a number of copies of "Antidious". This is actually a book, which you can read with the ATTACK control (not the most aptly named; sorry). Read and enjoy.
+You may end up with a number of copies of "Antidious". This is actually a book, which you can read with the ATTACK control (confusing, sorry). Read and enjoy.
 
 ---
 
