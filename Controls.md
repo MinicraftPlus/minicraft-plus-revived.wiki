@@ -7,9 +7,9 @@ Here's all of them:
 
  - EXIT (Default key: "ESCAPE") - Exits the menu, and goes back to the previous one.
 
- - ATTACK (Default key: "C|SPACE") - This basically uses the currently held item, which could be a sword or a tile, or some furniture. This also selects the item in your inventory. However, to get in bed, use the "MENU" key.
+ - ATTACK (Default key: "C|SPACE") - This basically uses the currently held item, which could be a sword or a tile, or some furniture. Maybe it should be called "USEITEM", I don't know. This also selects the item in your inventory.
 
- - MENU (Default key: "X|ENTER") - used to open menus (such as your crafting menu) or otherwise interact with objects, besides hitting them or using your held item.
+ - MENU (Default key: "X|ENTER") - used to open menus (such as your crafting menu) or otherwise interact with objects, besides hitting them or using your held item, such as getting in bed.
 
  - CRAFT (Default key: "Z") - open/close personal crafting window.
 
