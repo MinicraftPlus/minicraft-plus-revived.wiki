@@ -3,31 +3,31 @@ Here's all of them:
 
 - UP/DOWN/LEFT/RIGHT - pretty self-explanatory; these determine which keys make the player move around.
 
- - SELECT (Default key: "ENTER") - 
+ - SELECT (Default key: "ENTER") - used for menus before starting the game, like the title screen, and also for the pause menu, to select the current option.
 
- - EXIT (Default key: "ESCAPE") - 
+ - EXIT (Default key: "ESCAPE") - Exits the menu, and goes back to the previous one.
 
- - ATTACK (Default key: "C|SPACE") - attack action references "C" key
+ - ATTACK (Default key: "C|SPACE") - This basically uses the currently held item, which could be a sword or a tile, or some furniture. This also selects the item in your inventory. However, to get in bed, use the "MENU" key.
 
- - MENU (Default key: "X|ENTER") - and so on... menu does various things.
+ - MENU (Default key: "X|ENTER") - used to open menus (such as your crafting menu) or otherwise interact with objects, besides hitting them or using your held item.
 
  - CRAFT (Default key: "Z") - open/close personal crafting window.
 
- - PICKUP (Default key: "V") - pickup torches / furniture; this replaces the power glove.
+ - PICKUP (Default key: "V") - pickup torches / furniture; this replaces the power glove, if you played the old version.
 
  - DROP-ONE (Default key: "Q") - drops the item in your hand, or selected in your inventory, by ones; it won't drop an entire stack
 
  - DROP-STACK (Default key: "SHIFT-Q") - drops the item in your hand, or selected in your inventory, entirely; even if it's a stack.
 
- - PAUSE (Default key: "ESCAPE") - pause the Game.
+ - PAUSE (Default key: "ESCAPE") - pause the game.
 
- - SETHOME (Default key: "SHIFT-H") - set your home.
+ - SETHOME (Default key: "SHIFT-H") - set your home. This is a spot that you can teleport to with the HOME key at any point, as long as you are on the surface.
 
- - HOME (Default key: "H") - go to set home.
+ - HOME (Default key: "H") - go to set home. Note: on Hardcore mode, there is a penalty for using this.
 
  - POTIONEFFECTS (Default key: "P") - toggle potion effect display
 
- - INFO (Default key: "SHIFT-I") - toggle player stats display
+ - INFO (Default key: "SHIFT-I") - open player stats display
 
 ---
 
