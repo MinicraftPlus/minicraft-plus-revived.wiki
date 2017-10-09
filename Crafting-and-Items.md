@@ -8,10 +8,6 @@ To craft most items, you need a workbench, which you can make in your personal c
 
 ---
 
-"Antidious" is a book. Read it by pressing the attack key while holding it in hand.
-
----
-
 Lapis is an ore that appears underground. It is used for potions, perhaps making bottles. You need to craft an enchanter before you can make potions.
 
 Light potioms temporarily increase the light radius of youself, as well as torches.
