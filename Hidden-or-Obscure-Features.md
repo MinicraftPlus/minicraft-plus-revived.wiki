@@ -5,7 +5,7 @@ In score mode, you can choose the duration of the game, but there are only a cou
 
 ---
 
-To build a house, there's a couple things you need to do. You have floors, walls, and doors are your disposal, in the wooden and stone varieties. :P there is also an assortment of colored wool you can get you fancy colorful floors. Just make a loom, and then checks the requirements. Wool is from sheep, obviously.
+To build a house, there's a couple things you need to do. You have floors, walls, and doors at your disposal, in the wooden and stone varieties. :P there is also an assortment of colored wool you can get you fancy colorful floors. Just make a loom, and then checks the requirements. Wool is from sheep, obviously.
 
 To place down your wood, wool, or stone floors, you first have to dig out any grass, sand, and/or dirt, until you have a hole tile. You do this with a shovel.
 Once you have your hole, you can place your chosen flooring into it.
