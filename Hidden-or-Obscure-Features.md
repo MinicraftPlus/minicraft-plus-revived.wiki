@@ -11,7 +11,7 @@ To place down your wood, wool, or stone floors, you first have to dig out any gr
 Once you have your hole, you can place your chosen flooring into it.
 To put walls and doors, you first have to have a floor of the same material of the wall/door you want to place; then just set it on top of the flooring.
 
-To remove wooden stuff, you should just use an axe, but use a pickaxe for stone, and wood of an axe doesn't work.
+To remove wooden stuff, you should just use an axe, but use a pickaxe for stone, and wood if an axe doesn't work.
 
 ---
 
