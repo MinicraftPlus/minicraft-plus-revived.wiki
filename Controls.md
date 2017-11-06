@@ -15,7 +15,7 @@ Here's all of them:
 
  - PICKUP (Default key: "V") - pickup torches / furniture; this replaces the power glove, if you played the old version.
 
- - DROP-ONE (Default key: "Q") - drops the item in your hand, or selected in your inventory, by ones; it won't drop an entire stack
+ - DROP-ONE (Default key: "Q") - drops the item in your hand, or selected in your inventory, by ones; it won't drop an entire stack. This also will move single items to and from a chest.
 
  - DROP-STACK (Default key: "SHIFT-Q") - drops the item in your hand, or selected in your inventory, entirely; even if it's a stack.
 
