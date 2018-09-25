@@ -45,7 +45,7 @@ Here is a list of the server commands. The list, and in-game help page/text, is 
 
   option_name: displays the current value of that option
 
-  option_name value:, will set the option to the specified value, provided it is a valid value for that option.
+  option_name value: will set the option to the specified value, provided it is a valid value for that option.
 
 
 ---
@@ -81,7 +81,7 @@ Here is a list of the server commands. The list, and in-game help page/text, is 
 
 ##### change the server gamemode.
 
-  mode: one of the following: c(reative), su(rvivial), t(imed) / score, h(ardcore)
+  mode: one of the following: c(reative), s(urvivial), t(imed) / score, h(ardcore)
 
 
 ---
@@ -121,7 +121,7 @@ Here is a list of the server commands. The list, and in-game help page/text, is 
 
   if world coordinates are specified, an x and y coordinate are required. A level depth may optionally be specified to go to a different level; if not specified, the current level is assumed.
 
-  the symbol \"~\" may be used in place of an x or y coordinate, or a level, to mean the current player position on that axis. additionally, an offset may be specified by writing it like so: \"~-3 ~\". this means 3 tiles to the left of the current player position.
+  the symbol \"\~\" may be used in place of an x or y coordinate, or a level, to mean the current player position on that axis. additionally, an offset may be specified by writing it like so: \"\~-3 \~\". this means 3 tiles to the left of the current player position.
 
 
 ---
