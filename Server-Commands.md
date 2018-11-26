@@ -1,4 +1,4 @@
-Here is a list of the server commands. The list, and in-game help page/text, is defined in [minicraft/ConsoleReader.java](https://github.com/chrisj42/minicraft-plus-revived/blob/master/src/minicraft/core/io/ConsoleReader.java), but I'll sort of duplicate it here.
+Here is a list of the server commands. The list, and in-game help page/text, is defined in [minicraft.core.io.ConsoleReader.java](https://github.com/chrisj42/minicraft-plus-revived/blob/master/src/minicraft/core/io/ConsoleReader.java), but I'll sort of duplicate it here.
 
 ---
 ### HELP
