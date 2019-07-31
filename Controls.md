@@ -29,10 +29,10 @@ Here's all of them:
 
  - INFO (Default key: "SHIFT-I") - open player stats display
 
+ - QUICKSAVE (Default key: "R") - shortcut key to save the world (can also be done from pause menu)
+
 ---
 
 Controls that exist, but aren't editable:
 
  - "F3" - toggle fps display
-
- - "R" - shortcut key to save the world (can also be done from pause menu)
