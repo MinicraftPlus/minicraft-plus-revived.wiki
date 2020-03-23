@@ -13,7 +13,7 @@ The files must be placed in `playminicraft/mods/Minicraft_Plus/resources/`
 ## Important Quirks
 
 ### White
-Pure white (RGB 255, 255, 255) can be replaced with any color, specifically this happens with:
+Pure white (RGB 255, 255, 255) can be replaced with any color by the code, specifically this happens with:
 * Potions
 * Grass and Sand tiles
 * Water and lava tiles
