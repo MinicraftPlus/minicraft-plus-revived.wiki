@@ -1,5 +1,3 @@
-This is going to be a long one.
-
 # Overview
 
 ## The Files
@@ -9,6 +7,8 @@ The sprites are divided into four files, `items.png`, `tiles.png`, `entities.png
 
 ### Location
 The files must be placed in `playminicraft/mods/Minicraft_Plus/resources/`
+
+A zip containing the default textures can be found [here](https://drive.google.com/file/d/1C486MLUIaT2u3apFRUha8mDrKN2Uuo0w/view?usp=sharing)
 
 ## Important Quirks
 
