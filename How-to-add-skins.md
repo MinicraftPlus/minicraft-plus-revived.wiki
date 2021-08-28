@@ -1,0 +1,21 @@
+# Overview
+
+## The spritesheet
+### General
+The spritesheet of the skin is divided into 2 sections, it is obligatory to have them so that the game can read the spritesheet correctly. This does not apply to the spritesheet inside the .jar, which contains more skins in addition to the division.
+
+The player's sprites are 16x16 each with 8 animation frames, 4 normal frames, and 4 frames that will serve for the animation of carring a furniture. As a general rule, to be able to use clothes in the game you have to color the area that clothes should be on white (RGB 255,255,255), this so that the game can read the color of the sprite only change it where it is necessary.
+
+In the second part, there are the Player's sprites but with the AirWizard suit, it meets the same rules, except for the white color, it is optional
+
+### Location
+The game uses the spritesheet Skins.png in `Resources/Textures` inside the .jar. It is independent of the texture packs, so when using one, it does not change, unless you replace it by opening the .jar with 7Zip or WinRar and replacing said spritesheet. This is divided not only into 2 sections, and there are also more skins in it.
+
+### How to add a and wear a Skin 
+There are 2 ways to put skins in the game:
+
+#### The recommended way
+Before starting, the spritesheet must be in the .png format and be 32x128px, as well as include the skin of the player and the AirWizard. Then it must be added in the following folder `playminicraft/mods/Minicraft_Plus/Skins/`. You can add many more, then in the game, in the main menu, select the option" Skins "and you will enter the Skins menu, there it should appear in the list
+
+#### Alternative way
+The second way requires opening the game's .jar with Winrar or 7Zip. After that, go to `Resources/Textures` and edit the spritesheet `Skins.png`, changing the existing skins (if more are added to the spritesheet the game will not read them, also you cannot change the name of the Skins in this way), then when opening the game the default skins will be different
