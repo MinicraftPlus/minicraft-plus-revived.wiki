@@ -12,7 +12,7 @@ In the second part, there are the Player's sprites but with the AirWizard suit, 
 The game uses the spritesheet Skins.png in `Resources/Textures` inside the .jar. It is independent of the texture packs, so when using one, it does not change, unless you replace it by opening the .jar with 7Zip or WinRar and replacing said spritesheet. This is divided not only into 2 sections, and there are also more skins in it.
 
 ### How to add a and wear a Skin 
-Create an image 128px wide, and 32px high. Create your skin, and then it must be added to `playminicraft/mods/Minicraft_Plus/skins/`, access able through your home directory on unix systems and %appdata% on Windows. The file must be saved as an .png, with the name of the file being the name of the skin. The skin should now be at the bottom of all the skins in the skin menu, accessible through the main menu.
+Create an image 128px wide, and 32px high. Create your skin and add it to `%appdata%/playminicraft/mods/Minicraft_Plus/skins/` on Windows or `~/.playminicraft/mods/Minicraft_Plus/skins/` on Linux. The file must be saved as an .png, with the name of the file being the name of the skin. The skin should now be at the bottom of all the skins in the skin menu, accessible through the main menu.
 
 You can add as many skins as you want.
 
