@@ -1,4 +1,4 @@
-To access: run the game from a command line with the option "--debug" after the jar name.
+To access: run the game from a [command line](How-to-start-the-game-from-the-terminal) with the option "--debug" after the jar name.
 
 Full command, run in the folder with the jar file:
 
