@@ -1,4 +1,4 @@
-Starting the game from the terminal/console/bash/command prompt is pretty easy. There are many reasons why you should start the game through the terminal, the most prominent being able to debug and look at the log. 
+Starting the game from the terminal/console/bash/command prompt is pretty easy. There are many reasons why you should start the game through the terminal, the most prominent being able to [debug](Debug-Powers) and look at the log. 
 
 ## How to do it
 To open the game you need to open the command line program on your system. It is called terminal on many Linux distributions and command prompt on Windows. After that, put `cd [folder of downloaded jar]` into the window and press enter. "folder of downloaded jar" is the folder of where you downloaded your jar file of Minicraft. This is usually just downloads in which case it would be, `cd Downloads` or `C:\Users\username\Downloads` on Windows.
