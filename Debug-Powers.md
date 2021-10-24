@@ -2,7 +2,7 @@ To access: run the game from a command line with the option "--debug" after the 
 
 Full command, run in the folder with the jar file:
 
-	java -jar nameofminicraftfile.jar --debug
+	java -jar (minicraft plus filename).jar --debug
 
 Be aware that these features are not guaranteed​ to be stable, and so it is possible that using them could create bugs that cannot appear in normal-mode gameplay.
 
