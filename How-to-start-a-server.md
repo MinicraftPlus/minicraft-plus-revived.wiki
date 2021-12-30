@@ -1,6 +1,6 @@
-Here's a quick little guide on how to start a server in minicraft plus:
+**NOTE: Multiplayer has been removed from the game until further notice. A multiplayer mirror is maintained by [El-Virus](https://github.com/ElVir-Software/minicraft-plus-online).**
 
-  The technical part: you need to forward TCP on port 4225 to bypass your firewall, and allow connections from other networks. [portforward.com](https://www.portforward.com) gives a pretty good guide on how to do something like this.  
+The technical part: you need to forward TCP on port 4225 to bypass your firewall, and allow connections from other networks. [portforward.com](https://www.portforward.com) gives a pretty good guide on how to do something like this.  
 
 Then to start a server, you need to choose or make a world, then you can either start the game from a command prompt with
 
