@@ -1,3 +1,4 @@
+> Texture Packs are deprecated, this tutorial is for versions prior to 2.1.0-dev2.
 # Overview
 
 ## The Files
