@@ -37,6 +37,6 @@ You may end up with a number of copies of "Antidious". This is actually a book, 
 
 ---
 
-In the sky, you'll find what looks like white ore, but when you try to mine it, it turns out to be invincible. This "cloud ore" serves no useful purpose, other than to provide a sense of unfulfillment in the player. :P
+In the sky, you'll find what looks like white ore, this is "cloud ore" and it’s only purpose to be mined and crafted into Totems of either Air or Wind. These can respawn the Air Wizard of the corresponding Totem color.
 
 ---
