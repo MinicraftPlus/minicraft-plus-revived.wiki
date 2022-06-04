@@ -16,8 +16,8 @@ The enemies there are of two new types: snakes, and knights. Snakes drop scales,
 
 Now, as for the additional storyline: you will find grayed-out chests scattered about on the dungeon floor. Attempting to open one of these "dungeon chests" will notify you that they are locked. (You may also notice that the chests cannot be moved.) In order to open a dungeon chest, you need to have a key, which knights (and maybe snakes?) will occasionally drop. As long as the key is in your inventory, you can attempt to open a dungeon chest, and the key will be removed and you will be able to access the contents of the chest. You can then also move them, and the color will be restored.
 
-The significance of these chests to the storyline, is that you must find and unlock all of them. How may there are depends on map size and random chance; if you press F3, while on the dungeon level, it will display how many locked chests remain.  
-Upon unlocking the final chest, you will receive 5 golden apples (because why not), and you will "hear" a noise from the surface (a notification will display that says so). Should you then return to the surface, you'll run into a second airwizard boss. However, this one is much different. Besides the fact that you're on the surface, rather than the sky, and it is colored differently, the airwizard is much faster in many ways. It is not stopped by any tiles (NEED FACT CHECK), and it has much more health. It also does more damage.  
-Should you defeat this monster airwizard, you get a cool reward.
+The significance of these chests to the storyline, is that you must find and unlock all of them. How may there are depends on map size and random chance; if you press F3, while on the dungeon level, it will display how many locked chests remain. Upon unlocking the final chest, you will receive 5 golden apples.
 
-And that's the end of the official storyline.
+However, there's more to do and more secrets to discover... Back in the sky world are white ores called cloud ore, which you can mine. You can craft a Totem of Air, which will respawn the air wizard when used.
+
+And of course, you may continue to play your world as usual afterwards.
