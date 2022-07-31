@@ -1,8 +1,17 @@
 To access: run the game from a [command line](How-to-start-the-game-from-the-terminal) with the option "--debug" after the jar name.
 
-Full command, run in the folder with the jar file:
+Full command to run with debug mode, run in the folder with the jar file:
 
 	java -jar (minicraft plus filename).jar --debug
+
+All available optional arguments:
+* `--debug` - To enable debug mode in game.
+* `--savedir` - To use another directory for the game data save other than the default one.
+* `--fullscreen` - To run the game in full screen on start.
+* `--debug-log-time` (will be available since 2.2) - To show the time on the logs.
+* `--debug-log-thread` (will be available since 2.2) - To show the thread of the log.
+* `--debug-log-trace` (will be available since 2.2) - To show the logs with log level lower than DEBUG. Only available when debug mode enabled.
+* `--debug-filelog-full` (will be available since 2.2) - To show more details in the file logs.
 
 Be aware that these features are not guaranteed​ to be stable, and so it is possible that using them could create bugs that cannot appear in normal-mode gameplay.
 
