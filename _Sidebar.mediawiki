@@ -1,0 +1,25 @@
+== Navigator ==
+
+{||
+    [[Home]]
+    |-
+    [[Controls]]
+    |-
+    [[Crafting and items]]
+    |-
+    [[Debug powers]]
+    |-
+    [[Hidden or obscure features]]
+    |-
+    [[How to add skins]]
+    |-
+    [[How to start a server]]
+    |-
+    [[How to start the game from the terminal]]
+    |-
+    [[Resource Packs]]
+    |-
+    [[Server commands]]
+    |-
+    [[Storyline guide]]
+|}
