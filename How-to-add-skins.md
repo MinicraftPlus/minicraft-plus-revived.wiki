@@ -6,7 +6,8 @@ The spritesheet of the skin is divided into 2 sections, it is obligatory to have
 
 The player's sprites are 16x16 each with 8 animation frames, 4 normal frames, and 4 frames that will serve for the animation of carring a furniture. As a general rule, to be able to use clothes in the game you have to color the area that clothes should be on white (RGB 255,255,255), this so that the game can read the color of the sprite only change it where it is necessary.
 
-In the second part, there are the Player's sprites but with the AirWizard suit, it meets the same rules, except for the white color, it is optional
+### Pre 2.1.0
+Version 2.0.7 has a second part, there are the Player's sprites but with the AirWizard suit, it meets the same rules, except for the white color, it is optional
 
 ### Location
 The game uses the spritesheet Skins.png in `Resources/Textures` inside the .jar. It is independent of the texture packs, so when using one, it does not change, unless you replace it by opening the .jar with 7Zip or WinRar and replacing said spritesheet. This is divided not only into 2 sections, and there are also more skins in it.
