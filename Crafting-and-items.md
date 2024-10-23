@@ -4,7 +4,7 @@ I suppose a good place to start is the crafting UI. I'll just explain the non-in
 
 ---
 
-To craft most items, you need a workbench, which you can make in your personal crafting menu (open with the CRAFT key, see [controls](https://github.com/chrisj42/minicraft-plus-revived/wiki/controls)). Here, you can lots of things, including more "crafting furniture", that you need to make other items, like looms for clothes, ovens for bread, furnaces for smelting ores, and anvils for iron/gold/gem armor and tools. There are also enchanters for, well, enchanting.
+To craft most items, you need a workbench, which you can make in your personal crafting menu (open with the CRAFT key). Here, you can lots of things, including more "crafting furniture", that you need to make other items, like looms for clothes, ovens for bread, furnaces for smelting ores, and anvils for iron/gold/gem armor and tools. There are also enchanters for, well, enchanting.
 
 ---
 

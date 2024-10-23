@@ -1,3 +1,8 @@
+> [!WARNING]
+> This page is being migrated to the Minicraft Wiki on wiki.gg,
+> so no further updates to the information are made here.
+> If the migration is completed, this page will be deleted.
+
 To access: run the game from a [command line](How-to-start-the-game-from-the-terminal) with the option "--debug" after the jar name.
 
 Full command to run with debug mode, run in the folder with the jar file:

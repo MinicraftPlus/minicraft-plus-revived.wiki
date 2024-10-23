@@ -1,3 +1,8 @@
+> [!WARNING]
+> This page is being migrated to the Minicraft Wiki on wiki.gg,
+> so no further updates to the information are made here.
+> If the migration is completed, this page will be deleted.
+
 The storyline of minicraft is fairly simple: defeat the airwizard. This page will elaborate on how to get there, as well as the extra storyline after achieving the main goal.
 
 ---

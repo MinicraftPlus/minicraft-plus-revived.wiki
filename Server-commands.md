@@ -1,3 +1,8 @@
+> [!WARNING]
+> This page is being migrated to the Minicraft Wiki on wiki.gg,
+> so no further updates to the information are made here.
+> If the migration is completed, this page will be deleted.
+
 **NOTE: Multiplayer has been removed from the game until further notice. A multiplayer mirror is maintained by [El-Virus](https://github.com/ElVir-Software/minicraft-plus-online).**
 
 Here is a list of the server commands. The list, and in-game help page/text, is defined in [minicraft.core.io.ConsoleReader.java](/chrisj42/minicraft-plus-revived/blob/master/src/main/java/minicraft/core/io/ConsoleReader.java), but I'll sort of duplicate it here.

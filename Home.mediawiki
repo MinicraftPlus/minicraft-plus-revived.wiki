@@ -2,4 +2,5 @@ Welcome to the Minicraft Plus wiki!
 
 I've added a couple fairly substantial pages, finally! Page listing is to the right.
 
-For further more game-related information, please head to [https://minicraft.wiki.gg/wiki/Minicraft_Wiki Wiki.gg Wiki!]
+This GitHub Wiki only lists the basic How-To guides regarding Minicraft+, for further information,
+especially game information, please head to [https://minicraft.wiki.gg/wiki/Minicraft_Wiki Minicraft Wiki on wiki.gg].

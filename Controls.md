@@ -1,3 +1,8 @@
+> [!WARNING]
+> This page is being migrated to the Minicraft Wiki on wiki.gg,
+> so no further updates to the information are made here.
+> If the migration is completed, this page will be deleted.
+
 So, I thought I would list the controls more or less concisely here, because there are some that aren't all that clear.
 Here's all of them:
 
